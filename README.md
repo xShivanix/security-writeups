@@ -1,28 +1,27 @@
-# DVWA Web Application Security Assessment
+# Security Writeups
 
-A hands-on penetration test of DVWA (Damn Vulnerable Web App) hosted on Metasploitable 2, performed in an isolated VMware lab.
+Hands-on penetration testing and security assessment writeups, covering lab environments and TryHackMe rooms.
 
-## What's inside
+## Projects
 
-Full report: [`DVWA_Walkthrough.pdf`](./DVWA_Walkthrough.pdf)
+### DVWA Web Application Security Assessment
+📄 [Full report](./DVWA_Walkthrough.pdf)
 
-10 vulnerabilities tested, documented, and mapped to OWASP Top 10, each with steps to reproduce, payloads, severity (CVSS), business impact, and remediation.
+• 10-finding penetration test of DVWA (Damn Vulnerable Web App) on Metasploitable 2, isolated VMware lab
+• Covers SQL Injection, Command Injection → Root (CVE-2009-1185), Stored/Reflected XSS with BeEF, CSRF, LFI, Insecure File Upload
+• Each finding mapped to OWASP Top 10 with CVSS severity, business impact, and remediation
 
-## Tools used
+### TryHackMe: SQL Injection
+📄 [Full writeup](./SQLi_Walkthrough.pdf)
+
+• Error-Based SQL Injection
+• Authentication Bypass
+• Boolean-Based Blind SQL Injection
+• Time-Based Blind SQL Injection
+
+## Tools used across these projects
 
 Kali Linux, Burp Suite, nmap, nikto, gobuster, sqlmap, Metasploit, BeEF, netcat
-
-## Top findings
-
-- **Command Injection → Root** — pipe bypass led to a reverse shell, then full root via a kernel exploit (CVE-2009-1185)
-- **SQL Injection (Classic + Blind)** — full database dump, all user password hashes extracted and cracked
-- **Stored XSS** — persistent payload auto-compromises every visitor, including a live BeEF browser hook
-- **Insecure File Upload** — unrestricted upload led to instant remote code execution
-
-## Deliverables
-
-- OWASP Top 10 risk mapping table
-- Full remediation checklist by category
 
 ## Author
 
