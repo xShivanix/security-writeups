@@ -12,7 +12,7 @@ Hands-on penetration testing and security assessment writeups, covering lab envi
 • Each finding mapped to OWASP Top 10 with CVSS severity, business impact, and remediation
 
 ### TryHackMe: SQL Injection
-📄 [Full writeup](./SQLi_Walkthrough.pdf)
+📄 [Full writeup](./SQL_Injection-Walkthrough.pdf)
 
 • Error-Based SQL Injection
 • Authentication Bypass
