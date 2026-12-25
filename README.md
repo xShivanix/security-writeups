@@ -12,12 +12,20 @@ Hands-on penetration testing and security assessment writeups, covering lab envi
 • Each finding mapped to OWASP Top 10 with CVSS severity, business impact, and remediation
 
 ### TryHackMe: SQL Injection
-📄 [Full writeup](./SQL_Injection-Walkthrough.pdf)
+📄 [Full writeup](./SQLi_Walkthrough.pdf)
 
 • Error-Based SQL Injection
 • Authentication Bypass
 • Boolean-Based Blind SQL Injection
 • Time-Based Blind SQL Injection
+
+### TryHackMe: Oh My WebServer
+📄 [Full writeup](./OhMyWebServer_Walkthrough.pdf)
+
+• Apache Path Traversal & RCE (CVE-2021-41773) for initial foothold
+• Privilege escalation via Linux capabilities
+• Pivoted to Docker host via a full port scan, found OMIGOD RCE (CVE-2021-38647)
+• Chained three vulnerabilities across two hosts to full root compromise
 
 ## Tools used across these projects
 
