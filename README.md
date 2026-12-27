@@ -28,7 +28,7 @@ Hands-on penetration testing and security assessment writeups, covering lab envi
 • Chained three vulnerabilities across two hosts to full root compromise
 
 ### TryHackMe: Guided Pentest - Web
-📄 [Full writeup]()
+📄 [Full writeup](./GuidedPentestWeb_Walkthrough.pdf)
 
 • IDOR exposing every user's profile, including an administrator account, via sequential ID enumeration
 • Weak password reset flow (token disclosed in response, 6-digit keyspace, no rate limiting) used for account takeover
