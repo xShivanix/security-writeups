@@ -27,6 +27,14 @@ Hands-on penetration testing and security assessment writeups, covering lab envi
 • Pivoted to Docker host via a full port scan, found OMIGOD RCE (CVE-2021-38647)
 • Chained three vulnerabilities across two hosts to full root compromise
 
+### TryHackMe: Guided Pentest - Web
+📄 [Full writeup](./GuidedPentestWeb_Walkthrough.pdf)
+
+• IDOR exposing every user's profile, including an administrator account, via sequential ID enumeration
+• Weak password reset flow (token disclosed in response, 6-digit keyspace, no rate limiting) used for account takeover
+• Client-side upload restriction bypassed via DevTools; server-side extension filter bypassed using `.phtml`
+• Unrestricted file upload chained into a reverse shell and remote code execution
+
 ## Tools used across these projects
 
 Kali Linux, Burp Suite, nmap, nikto, gobuster, sqlmap, Metasploit, BeEF, netcat
