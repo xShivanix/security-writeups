@@ -35,6 +35,14 @@ Hands-on penetration testing and security assessment writeups, covering lab envi
 • Client-side upload restriction bypassed via DevTools; server-side extension filter bypassed using `.phtml`
 • Unrestricted file upload chained into a reverse shell and remote code execution
 
+### TryHackMe: Guided Pentest - Infrastructure
+📄 [Full writeup](./GuidedPentestInfrastructure_Walkthrough.pdf)
+
+• Identified UnrealIRCd 3.2.8.1, a build with a known backdoor planted in its official distribution archive
+• Exploited via Metasploit's `unreal_ircd_3281_backdoor` module for initial shell access
+• Discovered plaintext root credentials left in a non-standard file during post-exploitation enumeration
+• Escalated to full root access via SSH using the discovered credentials
+
 ## Tools used across these projects
 
 Kali Linux, Burp Suite, nmap, nikto, gobuster, sqlmap, Metasploit, BeEF, netcat
